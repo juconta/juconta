@@ -45,5 +45,5 @@ Puedes verlos en mi repositorio:
 ---
 
 ## Contacto
- juancontato@gmail.com o juconta@homtial.com
+ 📧 juancontato@gmail.com o juconta@homtial.com
  📍 Santiago del Estero, Argentina
