@@ -1,7 +1,7 @@
 # Hola 👋 Soy Juan Pablo Contato
 
-🎓 Licenciado en Ciencias de Datos  
-💻 Técnico Superior en Desarrollo de Sistemas de Software  
+🎓 Licenciado en Ciencias de Datos (Ciclo de Complementacion Curricular) 
+💻 Técnico Superior en Desarrollo de Sistemas de Software (Instituto Superior Jorge Gottau) 
 📊 Estudiante de Ingeniería de Datos (Instituto ICARO - UNC)
 
 ---
@@ -45,5 +45,6 @@ Puedes verlos en mi repositorio:
 ---
 
 ## Contacto
- 📧 juancontato@gmail.com o juconta@homtial.com
+ 📧 Emails: juancontato@gmail.com o juconta@homtial.com
+ 💼 Linkedin: www.linkedin.com/in/juan-contato-4609325a
  📍 Santiago del Estero, Argentina
