@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hola 👋 Soy Juan Pablo Contato
 
-<!--
-**juconta/juconta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Licenciado en Ciencias de Datos  
+💻 Técnico Superior en Desarrollo de Sistemas de Software  
+📊 Estudiante de Ingeniería de Datos (Instituto ICARO - UNC)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+
+Soy un profesional del área informática con experiencia en sistemas y soporte técnico, actualmente orientando mi carrera hacia la **Ciencia de Datos y la Ingeniería de Datos**.
+
+Me interesa trabajar en proyectos relacionados con:
+
+- Análisis de datos
+- Procesamiento de datos
+- Ingeniería de datos
+- Desarrollo con Python
+
+---
+
+## Tecnologías y herramientas
+
+- Python
+- SQL
+- Pandas
+- Git / GitHub
+- Linux
+- Visual Studio Code
+
+---
+
+## Proyectos
+
+Actualmente estoy desarrollando proyectos de:
+
+- análisis de consumo eléctrico
+- pipelines ETL
+- dashboards de datos
+
+Puedes verlos en mi repositorio:
+
+📂 data-portfolio
+
+---
+
+## Contacto
+ juancontato@gmail.com o juconta@homtial.com
+ 📍 Santiago del Estero, Argentina
